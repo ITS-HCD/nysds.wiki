@@ -151,13 +151,12 @@ All contributions to the `develop` and `main` branches must go through a pull re
 **Submit a Pull Request**: Open a pull request targeting the `develop` branch. Please include:
 
 - A brief summary of the changes.
-- Indication of any breaking changes, along with necessary adaptation details.
+- Breaking changes and how to adapt.
 - Links to relevant issues. If none exist, create one before submitting the PR.
 
 #### Important Notes
 
-- Make sure your branch is up to date with `develop` before merging.
-- At least one approval is required before merging the pull request.
-- If new commits are added after approval, re-approval is required.
-- Do not force push or delete branches on `main`.
+- Make sure you've pulled the latest changes from `develop` before filing a PR.
+- At least one approval is required before the PR can be merged.
+- If you add new commits after your PR is approve, you'll need to get it approved again.
 - Only authorized maintainers can push directly to `main`.
