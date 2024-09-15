@@ -73,9 +73,12 @@ Each component under `packages/` follows this structure. When adding new compone
 
 ## Development Workflow
 
-Code cannot be pushed directly to `main` or `develop`. 
+Code cannot be pushed directly to `main` or `develop`, so you'll need to use a custom branch and pull requests (PRs). 
 
-First, create a branch following our [branching strategy](#branching-strategy). Once updates have been made, reviewed, tested, and committed, you can submit a pull requests (PRs) for approval. Once reviewed and approved, the PR will be merged into the respective branch.
+1. Create a branch following our [branching strategy](#branching-strategy) and switch to it;
+2. Make your code changes, review, test, and commit. 
+3. After completing your updates, submit a pull request (PRs) for approval. 
+4. Once reviewed and approved, the PR will be merged into the respective branch.
 
 ### Branching Strategy
 
@@ -147,9 +150,9 @@ All contributions to the `develop` and `main` branches must go through a pull re
 
 **Submit a Pull Request**: Open a pull request targeting the `develop` branch. Please include:
 
-   - A brief summary of the changes.
-   - Indication of any breaking changes, along with necessary adaptation details.
-   - Links to relevant issues. If none exist, create one before submitting the PR.
+- A brief summary of the changes.
+- Indication of any breaking changes, along with necessary adaptation details.
+- Links to relevant issues. If none exist, create one before submitting the PR.
 
 #### Important Notes
 
