@@ -1,0 +1,162 @@
+- [Project Overview](#about-excelsior)
+- [Setting Up Locally](#setting-up-locally)
+- [Folder Structure](#folder-structure)
+- [Development Workflow](#development-workflow)
+
+# About Excelsior
+
+**Excelsior is New York State's design system and web component library.** This is a guide for the design developers building Excelsior, with information about how to set up the project locally, how to get started working on components, and how our branching strategy, build processes, and deployment processes work.
+
+ Built with [Lit](https://lit.dev/) and bundled using [Rollup](https://rollupjs.org/), this library provides reusable **custom HTML elements** for use across New York State's digital products and services.
+
+Excelsior uses a **monorepo structure**. That means that everything — components, design tokens, utility classes, and supporting packages — is contained in this one repository, but individual components can be published separately so developers can be strategic about what they import.
+
+Here's how to get started building Excelsior:
+
+> [!WARNING]  
+> These technical notes may be moved to a sub-page in the future.
+
+
+## Setting Up Locally
+
+To contribute to Excelsior, you'll need to set up the project on your local machine.
+
+### Prerequisites
+
+Before working, you'll need to have the following installed:
+
+- Node.js (version 16.x or higher)
+- npm (included with Node.js)
+
+### Cloning the Repository
+
+First, clone the repository:
+
+```bash
+git clone https://github.com/ITS-HCD/excelsior.git
+```
+
+### Installing Dependencies
+
+Then, install all dependencies:
+
+```bash
+cd excelsior
+npm install
+```
+
+> [!NOTE]  
+> We're using npm workspaces to manage dependencies across multiple packages.
+
+## Folder Structure
+
+Here's a breakdown of the component library's folder structure:
+
+```bash
+/
+├── dist/                        # Compiled output for the full component library
+├── package.json                 # Main package.json with npm workspaces configuration
+├── tsconfig.json                # Main TypeScript configuration
+├── rollup.config.js             # Main Rollup configuration for bundling
+├── node_modules/                # Project-wide Node modules
+└── packages/                    # Individual components
+    ├── nys-button/              # Example component package
+    │   ├── src/
+    │   │   ├── index.ts         # Entry point for the NYS Button component
+    │   │   └── nys-button.ts    # Source code for the NYS Button component
+    │   ├── dist/                # Compiled output for the component
+    │   ├── tsconfig.json        # Component-specific TypeScript configuration
+    │   ├── rollup.config.js     # Component-specific Rollup configuration
+    │   └── package.json         # Component-specific npm package configuration
+    └── ...                      # Additional components
+```
+
+Each component under `packages/` follows this structure. When adding new components, please use this pattern.
+
+## Development Workflow
+
+Code cannot be pushed directly to `main` or `develop`. 
+
+First, create a branch following our [branching strategy](#branching-strategy). Once updates have been made, reviewed, tested, and committed, you can submit a pull requests (PRs) for approval. Once reviewed and approved, the PR will be merged into the respective branch.
+
+### Branching Strategy
+
+- **Main Branch**
+  **main**: The stable, production-ready branch. All changes are merged here via pull requests from the `develop` branch once they are ready for release.
+- **Develop Branch**  
+    **develop**: The branch where features, bug fixes, and other changes are combined. This is the branch used for testing and quality assurance before being merged into `main`. All work is merged here first from all other branches.
+- **Feature Branches**
+  **feature/[short-description]**: For new components or significant feature additions,  e.g. `feature/new-button-component`
+- **Bug Fix / Hotfix Branches**
+  **fix/[short-description]**: For bug fixes or minor improvements, e.g. `fix/button-hover-state`
+- **Chore Branches**
+  **chore/[short-description]**: For maintenance tasks such as dependency updates or refactoring, e.g. `chore/update-dependencies`
+- **Documentation Branches**
+  **docs/[short-description]**: For documentation updates or changes to guidelines, e.g. `docs/update-button-guidelines`
+
+### Running the Development Server
+
+To develop or modify components, start the development server. This command bundles the components and watches for changes, rebuilding automatically when files are modified.
+
+```bash
+npm run build:watch
+```
+
+### Building the Library
+
+To build the library for production or to verify a complete build locally, use the following commands:
+
+Build the entire library:
+
+```bash
+npm run build
+```
+
+Build all individual packages:
+
+```bash
+npm run build:packages
+```
+
+### Linting
+
+Before committing code, run the linter to check for any style or syntax issues that may conflict with our code standards. 
+
+To lint the entire project:
+
+```bash
+npm run lint
+```
+
+You can attempt to fix linting issues automatically:
+
+```bash
+npm run lint:fix
+```
+
+You can also lint or lint fix only components:
+
+```bash
+npm run lint:packages
+npm run lint:fix:packages
+```
+
+### Pull Requests and Code Reviews
+
+All contributions to the `develop` and `main` branches must go through a pull request.
+
+#### Pull Request Process
+
+**Submit a Pull Request**: Open a pull request targeting the `develop` branch. Please include:
+
+   - A brief summary of the changes.
+   - Indication of any breaking changes, along with necessary adaptation details.
+   - Links to relevant issues. If none exist, create one before submitting the PR.
+
+#### Important Notes
+
+- Make sure your branch is up to date with `develop` before merging.
+- At least one approval is required before merging the pull request.
+- If new commits are added after approval, re-approval is required.
+- Do not force push or delete branches on `main`.
+- Only authorized maintainers can push directly to `main`.
