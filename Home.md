@@ -16,7 +16,6 @@ Here's how to get started building Excelsior:
 > [!WARNING]  
 > These technical notes may be moved to a sub-page in the future.
 
-
 ## Setting Up Locally
 
 To contribute to Excelsior, you'll need to set up the project on your local machine.
@@ -44,10 +43,6 @@ Then, install all dependencies:
 cd excelsior
 npm install
 ```
-
-> [!NOTE]  
-> We're using npm workspaces to manage dependencies across multiple packages.
-
 ## Folder Structure
 
 Here's a breakdown of the component library's folder structure:
@@ -72,6 +67,9 @@ Here's a breakdown of the component library's folder structure:
 ```
 
 Each component under `packages/` follows this structure. When adding new components, please use this pattern.
+
+> [!NOTE]  
+> We're using npm workspaces in conjunction with RollUp to manage dependencies and builds across multiple packages.
 
 ## Development Workflow
 
