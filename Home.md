@@ -2,6 +2,7 @@
 - [Setting Up Locally](#setting-up-locally)
 - [Folder Structure](#folder-structure)
 - [Development Workflow](#development-workflow)
+- [Release Note Guidelines](#release-notes)
 
 # About Excelsior
 
@@ -160,3 +161,20 @@ All contributions to the `develop` and `main` branches must go through a pull re
 - At least one approval is required before the PR can be merged.
 - If you add new commits after your PR is approve, you'll need to get it approved again.
 - Only authorized maintainers can push directly to `main`.
+
+## Release Note Guidelines
+
+
+### Format 1: Human-friendly
+- Target: A marketing one-pager that will be distributed on shared Teams channels
+- Tone: conversational, friendly, easy-to-understand
+- Easy-to-understand explanation of technical concepts
+- Focus on the value to real people (e.g. why this matters)
+- Thank real people for their contribution (prioritize feature ownership by specific individuals)
+
+### Format 2: Technical 
+- Target: displayed in GitHub repo release and Excelsior site release page
+- Tone: Somewhat formal, succinct technical explanations
+- Links to relevant issues, tickets, repos, etc.
+- Where relevant descripe: packages updated (if relevant), A11Y updates, Breaking changes, Markup changes, description of change
+- Continue to thank people for their contributions
