@@ -2,7 +2,7 @@
 - [Setting Up Locally](#setting-up-locally)
 - [Folder Structure](#folder-structure)
 - [Development Workflow](#development-workflow)
-- [Release Note Guidelines](#release-notes)
+- [Release Note Guidelines](#release-note-guidelines)
 
 # About Excelsior
 
