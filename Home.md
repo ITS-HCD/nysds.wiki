@@ -34,6 +34,7 @@ Before working, you'll need to have the following installed:
 - [Node.js for macOS or Linux](https://www.theodinproject.com/lessons/foundations-installing-node-js)
 - [Node.js for WINDOWS](https://github.com/ITS-HCD/excelsior/wiki/Installing-Node.js-for-Windows)
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- [Connecting Git to Github](https://www.theodinproject.com/lessons/foundations-setting-up-git)
 
 ### Cloning the Repository
 
