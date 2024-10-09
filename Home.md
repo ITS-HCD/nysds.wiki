@@ -27,6 +27,11 @@ Before working, you'll need to have the following installed:
 
 - Node.js (version 16.x or higher)
 - npm (included with Node.js)
+- nvm (to manage different versions)
+
+``Here are some helpful links to get you started:``
+- [Node.js for MAC](https://www.theodinproject.com/lessons/foundations-installing-node-js)
+- [Node.js for WINDOWS](https://github.com/ITS-HCD/excelsior/wiki/Simplified-Instructions-for-Installing-NVM,-Node.js,-and-NPM-for-Windows)
 
 ### Cloning the Repository
 
