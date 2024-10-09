@@ -31,7 +31,7 @@ Before working, you'll need to have the following installed:
 
 ``Here are some helpful links to get you started:``
 - [Node.js for MAC](https://www.theodinproject.com/lessons/foundations-installing-node-js)
-- [Node.js for WINDOWS](https://github.com/ITS-HCD/excelsior/wiki/Simplified-Instructions-for-Installing-NVM,-Node.js,-and-NPM-for-Windows)
+- [Node.js for WINDOWS](https://github.com/ITS-HCD/excelsior/wiki/Installing-Node.js-for-Windows)
 
 ### Cloning the Repository
 
