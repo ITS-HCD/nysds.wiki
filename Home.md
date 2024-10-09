@@ -30,7 +30,7 @@ Before working, you'll need to have the following installed:
 - nvm (to manage different versions)
 
 ``Here are some helpful links to get you started:``
-- [Node.js for MAC](https://www.theodinproject.com/lessons/foundations-installing-node-js)
+- [Node.js for macOS or Linux](https://www.theodinproject.com/lessons/foundations-installing-node-js)
 - [Node.js for WINDOWS](https://github.com/ITS-HCD/excelsior/wiki/Installing-Node.js-for-Windows)
 
 ### Cloning the Repository
