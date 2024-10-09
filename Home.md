@@ -27,11 +27,13 @@ Before working, you'll need to have the following installed:
 
 - Node.js (version 16.x or higher)
 - npm (included with Node.js)
-- nvm (to manage different versions)
+- nvm (to manage different Node.js versions)
+- git (repo version control)
 
 ``Here are some helpful links to get you started:``
 - [Node.js for macOS or Linux](https://www.theodinproject.com/lessons/foundations-installing-node-js)
 - [Node.js for WINDOWS](https://github.com/ITS-HCD/excelsior/wiki/Installing-Node.js-for-Windows)
+- [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 ### Cloning the Repository
 
