@@ -1,7 +1,7 @@
-> [!NOTE]
-> We'll enable code signing after formal launch, but it's on hold now.
-
 # Code Signing
+
+> [!IMPORTANT]
+> We'll enable code signing after formal launch, but the requirement is on hold for now.
 
 We use GPG code signing to verify the integrity and authenticity of our Git commits. Signed commits provide extra security because they mean that changes have come from trusted sources and haven't been tampered with. This helps consumer teams better trust the codebase and improves our transparency, security, and accountability.
 
