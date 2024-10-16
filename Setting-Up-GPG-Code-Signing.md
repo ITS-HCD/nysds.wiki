@@ -67,20 +67,6 @@ You need to let GitHub know about your GPG key so it can verify your signed comm
 2. Go to your GitHub account settings, under **[SSH and GPG keys](https://github.com/settings/keys)**.
 3. Click **New GPG Key**, paste your public key, and click **Add GPG Key**.
 
-### Step 7: Test Your Setup
-
-Now, make a commit with GPG signing enabled:
-
-```git commit -S -m "Your commit message"```
-
-You should see something like this:
-
-```
-[master abc1234] Your commit message 1 file changed, 1 insertion(+) 
-gpg: Signature made with EDDSA key ID 9FED938356A75CFE 
-gpg: Good signature from "Your Name <your.email@its.ny.gov>"
-```
-
 ### Step 8: Configuring VSCode
 
 If you're using VSCode, you'll need to set it up with GPG for signed commits. 
@@ -115,3 +101,17 @@ export GPG_TTY=$(tty)
 4. **Restart VSCode**
 
 After configuring, restart to apply the changes. VSCode should now work properly with GPG-signed commits.
+
+### Step 7: Test Your Setup
+
+Now, make a commit with GPG signing enabled:
+
+```git commit -S -m "Your commit message"```
+
+You should see something like this:
+
+```
+[master abc1234] Your commit message 1 file changed, 1 insertion(+) 
+gpg: Signature made with EDDSA key ID 9FED938356A75CFE 
+gpg: Good signature from "Your Name <your.email@its.ny.gov>"
+```
