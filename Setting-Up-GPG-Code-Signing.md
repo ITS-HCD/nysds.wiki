@@ -90,6 +90,8 @@ If you're using VSCode, you'll need to set it up with GPG for signed commits.
    "git.enableCommitSigning": true
    ```
 
+   You may also find a checkbox for **Git: Enable Commit Signing** that you can check to enable.
+
 3. **Mac Users: Configure the GPG TTY environment**
 
 On macOS, you may also need to let VSCode know how to handle GPG passphrase prompts. Add the following line to your terminal profile (e.g., ~/.bashrc or ~/.zshrc):
