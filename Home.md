@@ -34,7 +34,10 @@ Before working, you'll need to have the following installed:
 - [Node.js for macOS or Linux](https://www.theodinproject.com/lessons/foundations-installing-node-js)
 - [Node.js for WINDOWS](https://github.com/ITS-HCD/excelsior/wiki/Installing-Node.js-for-Windows)
 - [Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-- [Connecting Git to Github](https://www.theodinproject.com/lessons/foundations-setting-up-git) --> Please be aware that in Windows, you may run into an issue with "ssh not recognized." You will need to install [OpenSSH](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell&pivots=windows-server-2022#install-openssh-for-windows-server). After installation, navigate to the ./ssh-keygen folder to complete setup from the original link starting with ".\ssh-keygen -t ed25519" (NOTE: this is done in admin PowerShell)
+- [Connecting Git to Github](https://www.theodinproject.com/lessons/foundations-setting-up-git) --> 
+> Issue Tip 1: Please be aware that in Windows, you may run into an issue with "ssh not recognized." You will need to install [OpenSSH](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell&pivots=windows-server-2022#install-openssh-for-windows-server). After installation, navigate to the ./ssh-keygen folder to complete setup from the original link starting with ".\ssh-keygen -t ed25519" (NOTE: this is done in admin PowerShell)
+> Issue Tip 2: For generating the ssh key on your local compute when you use keygen, you will need to put the id_rsa and id_rsa.pub files into o:/.ssh/id_rsa (Note: the keygen process should be done in Git Bash, not PowerShell)
+ 
 
 ### Cloning the Repository
 
