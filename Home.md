@@ -61,21 +61,23 @@ Here's a breakdown of the component library's folder structure:
 
 ```bash
 /
-├── dist/                        # Compiled output for the full component library
-├── package.json                 # Main package.json with npm workspaces configuration
-├── tsconfig.json                # Main TypeScript configuration
-├── rollup.config.js             # Main Rollup configuration for bundling
-├── node_modules/                # Project-wide Node modules
-└── packages/                    # Individual components
-    ├── nys-button/              # Example component package
+├── dist/                               # Compiled output for the full component library
+├── package.json                        # Main package.json with npm workspaces configuration
+├── tsconfig.json                       # Main TypeScript configuration
+├── vite.config.js                      # Main Vite configuration for bundling
+└── packages/                           # Individual components
+    ├── nys-button/                     # Example component package
     │   ├── src/
-    │   │   ├── index.ts         # Entry point for the NYS Button component
-    │   │   └── nys-button.ts    # Source code for the NYS Button component
-    │   ├── dist/                # Compiled output for the component
-    │   ├── tsconfig.json        # Component-specific TypeScript configuration
-    │   ├── rollup.config.js     # Component-specific Rollup configuration
-    │   └── package.json         # Component-specific npm package configuration
-    └── ...                      # Additional components
+    │   │   ├── index.ts                # Entry point for the NYS Button component
+    │   │   ├── nys-button.mdx          # Storybook documentation
+    │   │   ├── nys-button.stories.ts   # Storybook stories
+    │   │   ├── nys-button.test.ts      # Web test runner tests
+    │   │   └── nys-button.ts           # Source code
+    │   ├── dist/                       # Compiled output for the component
+    │   ├── tsconfig.json               # Component-specific TypeScript configuration
+    │   ├── vite.config.js              # Component-specific Vite build configuration
+    │   └── package.json                # Component-specific npm package configuration
+    └── ...                             # Additional components
 ```
 
 Each component under `packages/` follows this structure. When adding new components, please use this pattern.
