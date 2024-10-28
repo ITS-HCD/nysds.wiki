@@ -173,6 +173,10 @@ All contributions to the `develop` and `main` branches must go through a pull re
 - If you add new commits after your PR is approve, you'll need to get it approved again.
 - Only authorized maintainers can push directly to `main`.
 
+## Recommended VSCode Extensions
+- lit-html: syntax highlighting for html and js in tagged template strings
+- es6-string-css: syntax highlighting for css in tagged template literals
+
 ## Release Note Guidelines
 
 
