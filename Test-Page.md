@@ -4,8 +4,6 @@
 
 Overview of icon component.
 
-<summary>Component details</summary>
-
 <details>
 ### Props
 
