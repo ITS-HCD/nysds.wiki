@@ -5,6 +5,7 @@
 Overview of icon component.
 
 <details>
+
 ### Props
 
 * prop 1
