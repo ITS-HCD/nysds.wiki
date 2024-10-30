@@ -1,5 +1,7 @@
 # Component Specs
 
+[Link to component tracker.](https://nysemail.sharepoint.com/:x:/t/its.grp.UX-Design-Team/EW9wBG2YBOFIohAt7hWgw-sBtf07yoWN1YFWTQnlQCpLFQ?e=U2iLbK)
+
 ## Icon
 
 Overview of icon component.
