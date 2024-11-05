@@ -52,7 +52,7 @@ _Radio Button component is used to provide users multi-choices, but only allow t
 
 <details>
 
-<summary>More details</summary>
+<summary>Radio Button Specs</summary>
 
 ### Props
 
