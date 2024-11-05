@@ -4,11 +4,33 @@
 
 ## Icon
 
-_Brief description and intended use of icon component._
+_Icon component is used to display an icon SVG either on its own or in the context of other components (input, button, etc)._
 
 <details>
 
-<summary>More details</summary>
+<summary>Icon Specs</summary>
+
+### Props
+
+* name
+* prop 2
+* prop 3
+
+### Variants
+
+* variant 1
+* variant 2
+* variant 3
+
+</details>
+
+## Checkbox
+
+_Checkbox component is used to provide users a multi-choice, multi-selection during filling out a form. This will create a checkbox element for use in web forms._
+
+<details>
+
+<summary>Checkbox Specs</summary>
 
 ### Props
 
@@ -24,9 +46,9 @@ _Brief description and intended use of icon component._
 
 </details>
 
-## Checkbox
+## Radio Button
 
-_Brief description and intended use of checkbox component._
+_Radio Button component is used to provide users multi-choices, but only allow them to select a single option. This will create a set of radio buttons for a web form._
 
 <details>
 
