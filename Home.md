@@ -8,7 +8,7 @@
 
 **Excelsior is New York State's design system and web component library.** This is a guide for the design developers building Excelsior, with information about how to set up the project locally, how to get started working on components, and how our branching strategy, build processes, and deployment processes work.
 
- Built with [Lit](https://lit.dev/) and bundled using [Rollup](https://rollupjs.org/), this library provides reusable **custom HTML elements** for use across New York State's digital products and services.
+ Built with [Lit](https://lit.dev/) and bundled using [Vite](https://vite.dev/), this library provides reusable **custom HTML elements** for use across New York State's digital products and services.
 
 Excelsior uses a **monorepo structure**. That means that everything — components, design tokens, utility classes, and supporting packages — is contained in this one repository, but individual components can be published separately so developers can be strategic about what they import.
 
