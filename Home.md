@@ -8,7 +8,7 @@
 
 **Excelsior is New York State's design system and web component library.** This is a guide for the design developers building Excelsior, with information about how to set up the project locally, how to get started working on components, and how our branching strategy, build processes, and deployment processes work.
 
- Built with [Lit](https://lit.dev/) and bundled using [Vite](https://vite.dev/), this library provides reusable **custom HTML elements** for use across New York State's digital products and services.
+Built with [Lit](https://lit.dev/) and bundled using [Vite](https://vite.dev/), this library provides reusable **custom HTML elements** for use across New York State's digital products and services.
 
 Excelsior uses a **monorepo structure**. That means that everything — components, design tokens, utility classes, and supporting packages — is contained in this one repository, but individual components can be published separately so developers can be strategic about what they import.
 
@@ -30,7 +30,8 @@ Before working, you'll need to have the following installed:
 - nvm (to manage different Node.js versions)
 - git (repo version control)
 
-``Here are some helpful links to get you started:``
+Here are some helpful links to get you started:
+
 - [Node.js for macOS or Linux](https://www.theodinproject.com/lessons/foundations-installing-node-js)
 - [Node.js for WINDOWS](https://github.com/ITS-HCD/excelsior/wiki/Installing-Node.js-for-Windows)
 - [Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
