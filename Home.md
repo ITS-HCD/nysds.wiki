@@ -83,7 +83,7 @@ Here's a breakdown of the component library's folder structure:
 Each component under `packages/` follows this structure. When adding new components, please use this pattern.
 
 > [!NOTE]  
-> We're using npm workspaces in conjunction with RollUp to manage dependencies and builds across multiple packages.
+> We're using npm workspaces in conjunction with Vite to manage dependencies and builds across multiple packages.
 
 ## Development Workflow
 
