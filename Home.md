@@ -4,22 +4,22 @@
 - [Development Workflow](#development-workflow)
 - [Release Note Guidelines](#release-note-guidelines)
 
-# About Excelsior
+# About the New York State Design System (NYSDS)
 
-**Excelsior is New York State's design system and web component library.** This is a guide for the design developers building Excelsior, with information about how to set up the project locally, how to get started working on components, and how our branching strategy, build processes, and deployment processes work.
+**NYSDS is New York State's design system and web component library.** This is a guide for the designers and developers building NYSDS, with information about how to set up the project locally, how to get started working on components, and how our branching strategy, build processes, and deployment processes work.
 
 Built with [Lit](https://lit.dev/) and bundled using [Vite](https://vite.dev/), this library provides reusable **custom HTML elements** for use across New York State's digital products and services.
 
-Excelsior uses a **monorepo structure**. That means that everything — components, design tokens, utility classes, and supporting packages — is contained in this one repository, but individual components can be published separately so developers can be strategic about what they import.
+NYSDS uses a **monorepo structure**. That means that everything — components, design tokens, utility classes, and supporting packages — is contained in this one repository, but individual components can be published separately so developers can be strategic about what they import.
 
-Here's how to get started building Excelsior:
+Here's how to get started building NYSDS:
 
 > [!WARNING]  
 > These technical notes may be moved to a sub-page in the future.
 
 ## Setting Up Locally
 
-To contribute to Excelsior, you'll need to set up the project on your local machine.
+To contribute to NYSDS, you'll need to set up the project on your local machine.
 
 ### Prerequisites
 
@@ -45,7 +45,7 @@ Here are some helpful links to get you started:
 First, clone the repository:
 
 ```bash
-git clone https://github.com/ITS-HCD/excelsior.git
+git clone https://github.com/ITS-HCD/nysds.git
 ```
 
 ### Installing Dependencies
@@ -53,7 +53,7 @@ git clone https://github.com/ITS-HCD/excelsior.git
 Then, install all dependencies:
 
 ```bash
-cd excelsior
+cd nysds
 npm install
 ```
 ## Folder Structure
