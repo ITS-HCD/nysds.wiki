@@ -1,4 +1,4 @@
-- [Project Overview](#about-excelsior)
+- [Project Overview](#about-the-new-york-state-design-system-nysds)
 - [Setting Up Locally](#setting-up-locally)
 - [Folder Structure](#folder-structure)
 - [Development Workflow](#development-workflow)
