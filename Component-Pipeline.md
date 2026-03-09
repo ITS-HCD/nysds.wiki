@@ -10,7 +10,7 @@ Minor release 1.13.1 with bugfixes, no component release
  - [Dropdown](https://github.com/ITS-HCD/nysds/issues/1128)
 
 ## Sprint 35 – Target Release: Thu Mar 5, 2026
- - [Quick exit](https://github.com/ITS-HCD/nysds/issues/819)
+ - [Quick exit](https://github.com/ITS-HCD/nysds/issues/819) **(ON HOLD)**
 
 ## Sprint 36 – Target Release: Thu Mar 19, 2026
  - [Video player](https://github.com/ITS-HCD/nysds/issues/1007)
