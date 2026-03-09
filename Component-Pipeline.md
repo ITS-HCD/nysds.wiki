@@ -17,12 +17,12 @@ Minor release
  - [Video player](https://github.com/ITS-HCD/nysds/issues/1007)
 
 ## Sprint 37
- - [Tabs](#1306)
- - [Breadcrumbs](#1307)
+ - [Tabs](https://github.com/ITS-HCD/nysds/issues/1306)
+ - [Breadcrumbs](https://github.com/ITS-HCD/nysds/issues/1307)
 
 ## Sprint 38
  - Tag
- - On this page
+ - Vertical main nav menu
 
 ## Sprint 39
  - Feedback
@@ -30,3 +30,7 @@ Minor release
 
 ## Sprint 40
  - Data card
+
+## Unsprinted
+ - Flex Gap
+ - On this page
