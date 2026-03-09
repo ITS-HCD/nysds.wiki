@@ -21,16 +21,16 @@ Minor release
  - [Breadcrumbs](https://github.com/ITS-HCD/nysds/issues/1307)
 
 ## Sprint 38
- - Tag
+ - Flex Gap
  - Vertical main nav menu
 
 ## Sprint 39
- - Feedback
+ - Tag
  - Process list
 
 ## Sprint 40
  - Data card
 
 ## Unsprinted
- - Flex Gap
  - On this page
+ - Feedback
