@@ -25,12 +25,12 @@ Minor release
  - [Vertical main nav menu](https://github.com/ITS-HCD/nysds/issues/1369)
 
 ## Sprint 39
+ - Data card
  - Tag
  - Process list
 
 ## Sprint 40
- - Data card
-
-## Unsprinted
  - On this page
  - Feedback
+
+## Unsprinted
