@@ -4,7 +4,7 @@ A skill to guide the creation and refactoring of web pages using the New York St
 
 # NYSDS Page Builder
 
-Before you begin working on any prompt, be sure that the NYSDS MCP server is connected to gemini and returns a valid response. If the server is not connected, return an error and advise to add the server to the .gemini/settings.json file. The server should be added as follows:
+Before you begin working on any prompt, be sure that the NYSDS MCP server is connected to your LLM and returns a valid response. If the server is not connected, return an error and advise to add the server to the MCP server configuration. The server should be added as follows:
 
 ```json
 {
